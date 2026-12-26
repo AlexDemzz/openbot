@@ -17,7 +17,7 @@ export interface PluginCatalogIndex {
 export const PLUGIN_CATALOG_INDEX: PluginCatalogIndex = {
   schemaVersion: 1,
   catalogVersion: "v1",
-  catalogSha256: "05f4303b9065bb2289e007d9780133016f10fd64ec6e58db5760b6bbadac3efd",
+  catalogSha256: "ed1ab526d791a347c37a5adfb755d5f1335ddfa1f9a22a448d6e4f243d3da81c",
   updatedAt: "2026-11-10T00:00:00.000Z",
   plugins: [
     { slug: "aave", version: "1.0.0", featured: true },
@@ -8082,7 +8082,7 @@ export const PLUGIN_CATALOG_DETAILS: Record<string, PluginCatalogDetail> = {
     name: "Re:bots",
     tagline: "One inbox for everything your agents are waiting on",
     description:
-      "Re:bots is the inbox where your AI agents file what they need from you. Each question, decision, approval or to-do becomes its own item, so nothing gets lost in a long chat message. Your agent files an ask with the evidence behind it: key numbers, a chart, a table or a short text. You answer in Re:bots with a button, a key or a sentence. The agent then picks your answer up and carries on. One ask per item: a message that bundles several questions is refused, and the agent is told how to split it. Filing the same ask again updates it, and returns your answer if you already gave one. An ask can carry a deadline and a default answer. An agent only sees what was filed under the platform you connect it to. An answer tells the agent what you decided. It does not replace the approval its platform asks for before a payment, a message or a post. To have your agents use Re:bots without being told, follow the setup at rebots.app/connect.",
+      'Re:bots is the inbox where your AI agents file what they need from you. Each question, decision, approval or to-do becomes its own item, so nothing gets lost in a long chat message. Your agent files an ask with the evidence behind it: key numbers, a chart, a table or a short text. You answer in Re:bots with a button, a key or a sentence. The agent then picks your answer up and carries on. One ask per item: a message that bundles several questions is refused, and the agent is told how to split it. Filing the same ask again updates it, and returns your answer if you already gave one. An ask can carry a deadline and a default answer. An agent only sees what was filed under the platform you connect it to. An answer tells the agent what you decided. It does not replace the approval its platform asks for before a payment, a message or a post. When Re:bots is connected, send your agent this message, so that it uses Re:bots without being told: "Connect Re:bots for me: read rebots.app/install and follow it."',
     category: "productivity",
     creatorName: "Re:bots",
     iconUrl: "https://rebots.app/icon-512.png",
